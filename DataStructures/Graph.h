@@ -64,6 +64,7 @@ protected:
     // auxiliary fields
     bool visited = false; // used by DFS, BFS, Prim ...
     bool processing = false; // used by isDAG (in addition to the visited attribute)
+    unsigned int indegree = 0; // used by topsort
     Edge<int>* path = nullptr;
     double longitude = 0;
     double latitude = 0;

@@ -1,0 +1,43 @@
+{
+  "title": "TSP Routing: Ocean Shipping & Urban Deliveries",
+  "tagline": "C++ Travelling Salesman solver comparing exact backtracking, an MST 2-approximation, simulated annealing and nearest neighbour on graphs of up to 10,000 nodes.",
+  "year": 2024,
+  "context": "University course (FEUP – Design of Algorithms, L.EIC, Programming Project 2)",
+  "team": [
+    { "name": "Alexandre Costa", "role": "Nearest neighbour with backtracking, greedy start for annealing, triangular approximation, Haversine fallback, integration" },
+    { "name": "Beatriz", "role": "Triangular approximation, menus and timing, Doxygen documentation" },
+    { "name": "Sofia", "role": "Backtracking, 2-opt, annealing loop and random-swap move, dataset menus" }
+  ],
+  "myRole": "Wrote the nearest-neighbour-with-backtracking heuristic for graphs that are not fully connected, the greedy starting tour for simulated annealing, the MST-based triangular approximation (with Beatriz) and the Haversine distance fallback. Also did most of the integration.",
+  "tags": ["algorithms", "graphs", "optimization", "cli", "c++", "university"],
+  "tech": ["C++17", "CMake", "Doxygen"],
+  "highlights": [
+    "Simulated annealing (greedy start, random swaps, temperature × 0.999 per step) found the shortest tour of all heuristics on every fully connected graph, from 25 to 900 nodes",
+    "On the toy graphs, annealing matched the exact backtracking optimum in a fraction of the time (341 in ~0.02 s vs ~0.8 s)",
+    "Nearest neighbour backtracks at dead ends to handle graphs that are not fully connected, with a user-chosen start node",
+    "Triangular approximation via Prim's MST and a preorder DFS walk: at most 2× optimal when the triangle inequality holds",
+    "Haversine great-circle distance fills in missing edges from node coordinates",
+    "Scales to real-world graphs of up to 10,000 nodes"
+  ],
+  "media": {
+    "hero": "media/hero.gif",
+    "thumbnail": "media/thumbnail.png",
+    "screenshots": [
+      "media/screenshots/01-main-menu.png",
+      "media/screenshots/02-algorithm-menu.png",
+      "media/screenshots/03-backtracking-shipping.png",
+      "media/screenshots/04-annealing-stadiums.png",
+      "media/screenshots/05-nearest-neighbor-shipping.png",
+      "media/diagrams/tourism-optimal-tour.png",
+      "media/diagrams/benchmark-fully-connected.png",
+      "media/diagrams/architecture.png"
+    ],
+    "clips": ["media/clips/demo-stadiums-28s.mp4"]
+  },
+  "links": {
+    "repo": "https://github.com/alexandre2004costa/AlexandreX5_D2",
+    "video": "",
+    "demo": "",
+    "report": "presentation.pdf"
+  }
+}

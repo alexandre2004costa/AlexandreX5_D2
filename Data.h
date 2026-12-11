@@ -12,7 +12,8 @@ using namespace std;
 
 class Data {
 public:
-    static void loadGraph(Graph<int> *graph, string fileName, bool first_line);
+    static string resolvePath(const string &fileName);
+    static bool loadGraph(Graph<int> *graph, string fileName, bool first_line);
     static void loadNodesInfo(Graph<int> *graph, string fileName);
 };
 

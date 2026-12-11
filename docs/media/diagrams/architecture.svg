@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="520" viewBox="0 0 940 520" font-family="-apple-system,'SF Pro Text','Helvetica Neue',Helvetica,Arial,sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="#8c959f"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="330" y="20" width="280" height="92" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="346" y="46" font-size="15" font-weight="600" fill="#191919">main.cpp  →  DisplayMenu</text>
+<text x="346" y="68" font-size="12.5" fill="#666666">Text menus: pick a graph, then an algorithm</text>
+<text x="346" y="87" font-size="12.5" fill="#666666">Times each run, prints path / distance</text>
+<rect x="30" y="180" width="260" height="130" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="46" y="206" font-size="15" font-weight="600" fill="#191919">Data</text>
+<text x="46" y="228" font-size="12.5" fill="#666666">loadGraph(): edges CSV → Graph</text>
+<text x="46" y="247" font-size="12.5" fill="#666666">loadNodesInfo(): lat / lon per node</text>
+<text x="46" y="266" font-size="12.5" fill="#666666">resolvePath(): finds files in data/</text>
+<rect x="330" y="180" width="580" height="150" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="346" y="206" font-size="15" font-weight="600" fill="#191919">Menu  (TSP algorithms)</text>
+<text x="346" y="228" font-size="12.5" fill="#666666">Backtracking: exact search with pruning, O(V!) worst case</text>
+<text x="346" y="247" font-size="12.5" fill="#666666">Triangular approximation: Prim MST + DFS preorder walk</text>
+<text x="346" y="266" font-size="12.5" fill="#666666">Simulated annealing: greedy tour, random swaps, T×0.999 per step</text>
+<text x="346" y="285" font-size="12.5" fill="#666666">Nearest neighbour from a chosen node, backtracks at dead ends</text>
+<text x="346" y="304" font-size="12.5" fill="#666666">Missing edge? Use Haversine distance between coordinates</text>
+<rect x="30" y="380" width="260" height="112" rx="10" fill="#fff8f0" stroke="#f0c9a6" stroke-width="1.5"/>
+<text x="46" y="406" font-size="15" font-weight="600" fill="#191919">data/  (CSV)</text>
+<text x="46" y="428" font-size="12.5" fill="#666666">toy-graphs/ shipping, stadiums, tourism</text>
+<text x="46" y="447" font-size="12.5" fill="#666666">fully-connected/  edges_25 … 900</text>
+<text x="46" y="466" font-size="12.5" fill="#666666">real-world/  graph 1–3 (1k–10k nodes)</text>
+<rect x="330" y="390" width="300" height="102" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="346" y="416" font-size="15" font-weight="600" fill="#191919">DataStructures/Graph.h</text>
+<text x="346" y="438" font-size="12.5" fill="#666666">Graph&lt;T&gt; · Vertex&lt;T&gt; · Edge&lt;T&gt;</text>
+<text x="346" y="457" font-size="12.5" fill="#666666">unordered_map id → vertex, adjacency lists</text>
+<text x="346" y="476" font-size="12.5" fill="#666666">MutablePriorityQueue (for Prim)</text>
+<rect x="660" y="390" width="250" height="102" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="676" y="416" font-size="15" font-weight="600" fill="#191919">Harvesine</text>
+<text x="676" y="438" font-size="12.5" fill="#666666">Great-circle distance in metres</text>
+<text x="676" y="457" font-size="12.5" fill="#666666">between two (lat, lon) points</text>
+<line x1="400" y1="112" x2="200" y2="178" stroke="#8c959f" stroke-width="1.6" marker-end="url(#ah)"/><text x="270.0" y="141.0" font-size="11.5" fill="#666666" text-anchor="middle">load graph</text>
+<line x1="470" y1="112" x2="520" y2="178" stroke="#8c959f" stroke-width="1.6" marker-end="url(#ah)"/><text x="541.0" y="145.0" font-size="11.5" fill="#666666" text-anchor="middle">run algorithm</text>
+<line x1="160" y1="378" x2="160" y2="312" stroke="#8c959f" stroke-width="1.6" marker-end="url(#ah)"/><text x="182.0" y="349.0" font-size="11.5" fill="#666666" text-anchor="middle">read</text>
+<line x1="480" y1="330" x2="480" y2="388" stroke="#8c959f" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="780" y1="330" x2="785" y2="388" stroke="#8c959f" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="250" y1="312" x2="360" y2="388" stroke="#8c959f" stroke-width="1.6" marker-end="url(#ah)"/><text x="311.0" y="342.0" font-size="11.5" fill="#666666" text-anchor="middle">builds</text>
+</svg>

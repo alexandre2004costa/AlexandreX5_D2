@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="430" viewBox="0 0 560 430" font-family="-apple-system,'SF Pro Text','Helvetica Neue',Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(0,20)"><text x="20.0" y="32.0" font-size="16.0" font-weight="600" fill="#191919">Tourism graph: optimal tour = 2600 m</text><text x="20.0" y="52.0" font-size="12.0" fill="#666666">Found by backtracking. Dashed lines are the edges not used. Layout is schematic.</text>
+<line x1="150.0" y1="90.0" x2="470.0" y2="360.0" stroke="#e3e6ea" stroke-width="1.5" stroke-dasharray="5.0 5.0"/>
+<line x1="150.0" y1="90.0" x2="420.0" y2="215.0" stroke="#e3e6ea" stroke-width="1.5" stroke-dasharray="5.0 5.0"/>
+<line x1="470.0" y1="360.0" x2="215.0" y2="175.0" stroke="#e3e6ea" stroke-width="1.5" stroke-dasharray="5.0 5.0"/>
+<line x1="420.0" y1="215.0" x2="140.0" y2="330.0" stroke="#e3e6ea" stroke-width="1.5" stroke-dasharray="5.0 5.0"/>
+<line x1="215.0" y1="175.0" x2="140.0" y2="330.0" stroke="#e3e6ea" stroke-width="1.5" stroke-dasharray="5.0 5.0"/>
+<line x1="150.0" y1="90.0" x2="215.0" y2="175.0" stroke="#f47230" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="158.5" y="122.5" width="48.0" height="20.0" rx="10.0" fill="#ffffff" stroke="#f47230" stroke-width="1.0"/>
+<text x="182.5" y="136.7" font-size="11.5" fill="#191919" text-anchor="middle">450 m</text>
+<line x1="215.0" y1="175.0" x2="420.0" y2="215.0" stroke="#f47230" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="293.5" y="185.0" width="48.0" height="20.0" rx="10.0" fill="#ffffff" stroke="#f47230" stroke-width="1.0"/>
+<text x="317.5" y="199.2" font-size="11.5" fill="#191919" text-anchor="middle">500 m</text>
+<line x1="420.0" y1="215.0" x2="470.0" y2="360.0" stroke="#f47230" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="421.0" y="277.5" width="48.0" height="20.0" rx="10.0" fill="#ffffff" stroke="#f47230" stroke-width="1.0"/>
+<text x="445.0" y="291.7" font-size="11.5" fill="#191919" text-anchor="middle">450 m</text>
+<line x1="470.0" y1="360.0" x2="140.0" y2="330.0" stroke="#f47230" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="281.0" y="335.0" width="48.0" height="20.0" rx="10.0" fill="#ffffff" stroke="#f47230" stroke-width="1.0"/>
+<text x="305.0" y="349.2" font-size="11.5" fill="#191919" text-anchor="middle">450 m</text>
+<line x1="140.0" y1="330.0" x2="150.0" y2="90.0" stroke="#f47230" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="121.0" y="200.0" width="48.0" height="20.0" rx="10.0" fill="#ffffff" stroke="#f47230" stroke-width="1.0"/>
+<text x="145.0" y="214.2" font-size="11.5" fill="#191919" text-anchor="middle">750 m</text>
+<circle cx="150.0" cy="90.0" r="9.0" fill="#191919" stroke="#ffffff" stroke-width="3.0"/>
+<text x="150.0" y="94.0" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">0</text>
+<text x="166.0" y="78.0" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">Carmo</text>
+<circle cx="215.0" cy="175.0" r="9.0" fill="#191919" stroke="#ffffff" stroke-width="3.0"/>
+<text x="215.0" y="179.0" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="231.0" y="163.0" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">Clérigos</text>
+<circle cx="140.0" cy="330.0" r="9.0" fill="#191919" stroke="#ffffff" stroke-width="3.0"/>
+<text x="140.0" y="334.0" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="156.0" y="318.0" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">Bolsa</text>
+<circle cx="420.0" cy="215.0" r="9.0" fill="#191919" stroke="#ffffff" stroke-width="3.0"/>
+<text x="420.0" y="219.0" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="404.0" y="203.0" font-size="13.5" font-weight="600" fill="#191919" text-anchor="end">Sé</text>
+<circle cx="470.0" cy="360.0" r="9.0" fill="#191919" stroke="#ffffff" stroke-width="3.0"/>
+<text x="470.0" y="364.0" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="440.0" y="390.0" font-size="13.5" font-weight="600" fill="#191919" text-anchor="middle">Ponte D. Luís I</text></g></svg>

@@ -64,15 +64,15 @@ void DisplayMenu::SelectGraphToy(){
     graph = new Graph<int>();
     switch (option){
         case 1:
-            Data::loadGraph(graph, "shipping.csv", true);
+            if (!Data::loadGraph(graph, "shipping.csv", true)) { SelectGraphType(); break; }
             Base();
             break;
         case 2:
-            Data::loadGraph(graph, "stadiums.csv", true);
+            if (!Data::loadGraph(graph, "stadiums.csv", true)) { SelectGraphType(); break; }
             Base();
             break;
         case 3:
-            Data::loadGraph(graph, "tourism.csv", true);
+            if (!Data::loadGraph(graph, "tourism.csv", true)) { SelectGraphType(); break; }
             Base();
             break;
         case 0:
@@ -115,51 +115,51 @@ void DisplayMenu::SelectGraphFully() {
     graph = new Graph<int>();
     switch (option){
         case 1:
-            Data::loadGraph(graph, "edges_25.csv", false);
+            if (!Data::loadGraph(graph, "edges_25.csv", false)) { SelectGraphType(); break; }
             SelectGraphConnect("nodes.csv");
             break;
         case 2:
-            Data::loadGraph(graph, "edges_50.csv", false);
+            if (!Data::loadGraph(graph, "edges_50.csv", false)) { SelectGraphType(); break; }
             SelectGraphConnect("nodes.csv");
             break;
         case 3:
-            Data::loadGraph(graph, "edges_75.csv", false);
+            if (!Data::loadGraph(graph, "edges_75.csv", false)) { SelectGraphType(); break; }
             SelectGraphConnect("nodes.csv");
             break;
         case 4:
-            Data::loadGraph(graph, "edges_100.csv", false);
+            if (!Data::loadGraph(graph, "edges_100.csv", false)) { SelectGraphType(); break; }
             SelectGraphConnect("nodes.csv");
             break;
         case 5:
-            Data::loadGraph(graph, "edges_200.csv", false);
+            if (!Data::loadGraph(graph, "edges_200.csv", false)) { SelectGraphType(); break; }
             SelectGraphConnect("nodes.csv");
             break;
         case 6:
-            Data::loadGraph(graph, "edges_300.csv", false);
+            if (!Data::loadGraph(graph, "edges_300.csv", false)) { SelectGraphType(); break; }
             SelectGraphConnect("nodes.csv");
             break;
         case 7:
-            Data::loadGraph(graph, "edges_400.csv", false);
+            if (!Data::loadGraph(graph, "edges_400.csv", false)) { SelectGraphType(); break; }
             SelectGraphConnect("nodes.csv");
             break;
         case 8:
-            Data::loadGraph(graph, "edges_500.csv", false);
+            if (!Data::loadGraph(graph, "edges_500.csv", false)) { SelectGraphType(); break; }
             SelectGraphConnect("nodes.csv");
             break;
         case 9:
-            Data::loadGraph(graph, "edges_600.csv", false);
+            if (!Data::loadGraph(graph, "edges_600.csv", false)) { SelectGraphType(); break; }
             SelectGraphConnect("nodes.csv");
             break;
         case 10:
-            Data::loadGraph(graph, "edges_700.csv", false);
+            if (!Data::loadGraph(graph, "edges_700.csv", false)) { SelectGraphType(); break; }
             SelectGraphConnect("nodes.csv");
             break;
         case 11:
-            Data::loadGraph(graph, "edges_800.csv", false);
+            if (!Data::loadGraph(graph, "edges_800.csv", false)) { SelectGraphType(); break; }
             SelectGraphConnect("nodes.csv");
             break;
         case 12:
-            Data::loadGraph(graph, "edges_900.csv", false);
+            if (!Data::loadGraph(graph, "edges_900.csv", false)) { SelectGraphType(); break; }
             SelectGraphConnect("nodes.csv");
             break;
         case 0:
@@ -192,15 +192,15 @@ void DisplayMenu::SelectGraphReal() {
     graph = new Graph<int>();
     switch (option){
         case 1:
-            Data::loadGraph(graph, "edges1.csv", true);
+            if (!Data::loadGraph(graph, "edges1.csv", true)) { SelectGraphType(); break; }
             SelectGraphConnect("nodes1.csv");
             break;
         case 2:
-            Data::loadGraph(graph, "edges2.csv", true);
+            if (!Data::loadGraph(graph, "edges2.csv", true)) { SelectGraphType(); break; }
             SelectGraphConnect("nodes2.csv");
             break;
         case 3:
-            Data::loadGraph(graph, "edges3.csv", true);
+            if (!Data::loadGraph(graph, "edges3.csv", true)) { SelectGraphType(); break; }
             SelectGraphConnect("nodes3.csv");
             break;
         case 0:
